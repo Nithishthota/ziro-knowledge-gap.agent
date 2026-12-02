@@ -1,0 +1,5 @@
+article_id,title,content
+KB01,Password Reset,Customers can reset their account password from the sign in page using the Forgot Password link. Follow the email verification instructions.
+KB02,Profile Management,Customers can update profile details including their registered mobile number and delivery address from account settings.
+KB03,Payment Methods,This article describes supported payment methods and how to add or remove a payment method. It does not explain failed orders after a successful debit.
+KB04,Refund Basics,Refunds are processed after an order cancellation or return is approved. Contact support for transaction-specific questions.

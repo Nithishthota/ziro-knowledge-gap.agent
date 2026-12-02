@@ -1,0 +1,11 @@
+ticket_id,question,agent_feedback,handle_time_minutes,resolution_summary,agent_notes
+T001,How do I reset my account password?,Unhelpful,18,Customer could not find reset instructions,Agent searched old internal chat
+T002,I forgot my password and cannot sign in,Unhelpful,22,Password reset link was not clear,No current KB steps found
+T003,How can I change my registered mobile number?,Helpful,5,Customer updated profile,Existing profile article helped
+T004,Money was deducted but my order failed,Unhelpful,30,Payment status needed manual checking,Agent escalated to payments team
+T005,Payment deducted but order not placed,Unhelpful,27,Order was not created after payment,Agent searched internal chat
+T006,Where can I see my refund status?,Unhelpful,19,Customer needed refund tracking steps,Existing article may be incomplete
+T007,How can I update my delivery address?,Helpful,6,Customer changed address,Existing profile article helped
+T008,My refund has not arrived how do I track it?,Unhelpful,21,Customer asked for refund timeline,Agent could not find clear timeline
+T009,How do I download my invoice?,Unhelpful,17,Invoice download steps unclear,Documentation gap suspected
+T010,Where can I get the bill for my order?,Unhelpful,16,Customer could not locate invoice,Documentation gap suspected
